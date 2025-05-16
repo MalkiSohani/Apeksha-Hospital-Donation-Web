@@ -1,0 +1,74 @@
+
+ body{
+ 
+        background-image:linear-gradient(rgba(138, 125, 138, 0.5),#534053) ,url(../image/walllogin.jpg);
+        background-attachment: fixed;
+        background-size: cover;
+        font-family: sans-serif;  
+    }
+    
+
+.loginbox{
+    width: 650px;
+    height: 450px;
+    background: black;
+    color: #fff;
+    top:50%;
+    left:50%;
+    position: absolute;
+    transform: translate(-50%,-50%);
+    box-sizing: border-box;
+    padding: 30px 50px;
+    
+}
+.top{
+    margin: 0;
+    padding: 0 0 30px;
+    text-align: center;
+    font-size: 25px;
+    font-weight: bold;
+    
+}
+
+
+.loginbox .textInput{ 
+    margin-top: 5px;
+    height: 30px;
+    border: 1px solid #5E6E66;
+    margin-top: 3%;
+    font-size: 16px;
+    padding: 5px;
+    margin-left: 5%;
+    margin-right: 10px;
+    width: 400px;
+
+
+}
+
+.loginbox td{
+    margin: 0;
+    padding: 0;
+    color: #fff;
+    font-weight: bold;
+    
+}
+.loginbox input[type="submit"]{
+    border: none;
+    outline: none;
+    margin-top: 3%;
+    margin-left: 53%;
+    height: 40px;
+    width: 50%;
+    background: rgb(245, 245, 28);
+    color: #fff;
+    font-weight: bold;
+    font-size: 16px;
+    border-radius: 20px;
+}
+.loginbox input[type="submit"]:hover{
+   
+    cursor: pointer;
+    background-color: rgb(204, 15, 15);
+    color: #fff;
+    text-align: center;
+}

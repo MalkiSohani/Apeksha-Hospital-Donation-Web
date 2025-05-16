@@ -1,0 +1,57 @@
+
+.all_page{
+    font-family:Arial, Helvetica, sans-serif;
+    font-size: 20px;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    padding-top: 3em;
+    padding-right: 5em;
+    padding-left: 5em;
+    object-fit: contain;
+    
+}
+p{
+    font-size: 18px;
+}
+
+.home_two{
+    
+    font-size: 18px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+
+}
+
+.donation{
+    font-size: 14px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+.all_page{
+  
+    font-size: .9rem;
+
+}
+.quality_section{
+    
+    align-items: center;
+    margin-bottom: 1em;
+    text-align: center;
+}
+
+.quality_text p{
+    font-size: .9rem;
+    margin-bottom: 1em;
+    text-align: center;
+}
+.donation_one{
+    
+    font-size: 18px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.home_two .cmd-7 .image img {
+   margin-left: 6%;
+}
+.all_page .btn{
+    margin-left: 250%;
+}

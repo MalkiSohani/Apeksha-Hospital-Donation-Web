@@ -1,0 +1,67 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@200&family=Stylish&display=swap'); 
+
+.home_bg_container{
+    
+     background-image: linear-gradient(rgba(131, 85, 131, 0.5),rgba(128, 78, 124, 0.5)),url(../image/p9.jpg);
+     background-repeat: no-repeat;
+     background-size: cover;
+     background-position: center;
+     text-align: center;
+     padding: 2em;
+     object-fit: contain;
+ }
+
+.home_bg_txt{
+    color:white;
+    font-size: 2rem;
+    font-family: 'Stylish',Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    margin-bottom: 1em;
+    
+}
+
+.quality_container{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex-wrap: wrap;
+    padding: 5em 0;
+    background-color: rgb(241, 234, 241);
+   
+}
+
+.quality_text p{
+    font-size: 18px;
+    font-family: Arial, Helvetica, sans-serif;
+    margin-bottom: 1em;
+
+}
+
+
+.History{
+    font-size:18px;
+    font-family: Arial, Helvetica, sans-serif;
+    margin-bottom: 1em;
+    margin-left: 30px;
+    margin-right: 30px;
+    text-align: center;
+}
+
+.quality_container_section{
+    width: 50%;
+    animation: shadow 3s linear infinite;
+}
+
+.quality_section{
+    display: flex;
+    align-items: center;
+    margin-bottom: 2em;
+}
+
+.quality_image_container{
+    width: 40%;
+    animation: shadow 3s linear infinite;
+ }
+.quality_image_container img{
+    width: 100%;
+    animation: shadow 3s linear infinite;
+}

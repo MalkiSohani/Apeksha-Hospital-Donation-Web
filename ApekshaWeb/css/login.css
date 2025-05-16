@@ -1,0 +1,88 @@
+*{
+    margin: 0px;
+    padding: 0px;
+  
+    
+}
+body{
+ 
+    background-image:linear-gradient(rgba(90, 73, 90, 0.5),#8a4a8a) ,url(../image/loginwall.jpg);
+    background-attachment: fixed;
+    background-size: cover;
+    font-family: sans-serif;  
+}
+.loginbox{
+    
+    width: 320px;
+    height: 400px;
+    background: #000;
+    color: #fff;
+    top:50%;
+    left:50%;
+    position: absolute;
+    transform: translate(-50%,-50%);
+    box-sizing: border-box;
+    padding: 80px 30px;
+    
+}
+.avatar{
+    width: 120px;
+    height: 29%;
+    border-radius: 50%;
+    position: absolute;
+    top: -50;
+    left: calc(47% - 50px);
+}
+h1{
+    margin: 0;
+    padding: 0 0 10px;
+    text-align: center;
+    font-size: 22px;
+}
+.loginbox p{
+    margin: 0;
+    padding: 0;
+    font-weight: bold;
+}
+.loginbox input{
+    width: 100%;
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+.loginbox input[type="text"], input[type ="password"]{
+    border: none;
+    border-bottom: 1px solid #fff;
+    background: transparent;
+    outline: none;
+    height: 40px;
+    color: #fff;
+    font-size: 16px;
+}
+.loginbox input[type="submit"]{
+    border: none;
+    outline: none;
+    height: 40px;
+    background: rgb(245, 245, 28);
+    color: #fff;
+    font-weight: bold;
+    font-size: 18px;
+    border-radius: 20px;
+}
+.loginbox input[type="submit"]:hover{
+   
+    cursor: pointer;
+    background-color: rgb(204, 15, 15);
+    color: #fff;
+    text-align: center;
+}
+.loginbox a{
+    text-decoration: 12px;
+    line-height: 20px;
+    font-size: 14px;
+    color: darkgrey;
+
+}
+.loginbox  a:hover{
+    color: rgb(245, 245, 28);
+
+}

@@ -1,0 +1,108 @@
+:root{
+    --accent:rgb(185, 97, 185);
+   
+}
+@import url('https://fonts.googleapis.com/css?family=Poppins:wght@300;400;500&display=swap');
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background: white;
+    margin: 0px;
+    box-sizing: border-box;
+     
+}
+
+.main{
+    color: black;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: 1em;
+    width: 1200px;
+    margin: 30px auto;
+    text-align: center;
+}
+
+.card-holder{
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+.card{
+   
+    width: 20rem;
+    background-color: var(--accent);
+    color: rgb(245, 245, 245);
+    margin: auto;
+    border-radius: 20px;
+    float: left;
+    padding-bottom: 5%;
+
+}
+
+.card_name{
+    font-size: 1.7em;
+}
+
+.card-contents{
+    padding: 1rem;
+}
+
+h1{
+    margin-bottom: 1rem;
+    letter-spacing: 1px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 20px;
+}
+
+p{
+    font-size: 1.1em;
+    margin-bottom: 1rem;
+    margin-top: 1rem;
+    margin-right: 1rem;
+    margin-left: 1rem;
+    
+}
+
+.card_read-more{
+    display: block;
+    opacity: 0;
+    height: 0;
+    transition: all 0.5s;
+}
+
+.card_read-more--open{
+    display: block;
+    opacity: 1;
+    height: auto;
+}
+
+.read-more-btn{
+    display: inline-block;
+    color: var(--accent);
+    background-color: rgb(235, 233, 123);
+    padding: 10px 20px;
+    font-size: 1em;
+    position: relative;
+    z-index: 1;
+    transition: all 0.5s;
+    cursor: pointer;
+    border-radius: 4px;
+    width: 32px 50px;
+    margin-top: 10px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    text-align: center; 
+}
+
+.read-more-btn:hover{
+    background-color: rgb(30, 183, 189);
+    box-shadow: 0 0 2rem rgba(0,0,0,0.1);
+    transform: translateY(-3px);
+}

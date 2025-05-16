@@ -1,0 +1,27 @@
+*{
+   margin: 0;
+
+
+}
+.banner{
+    padding:30px 20px;min-height: 350px;
+    margin: 100px 0;
+    border-radius: 10px;
+    background-color: purple;
+
+}
+body{
+    
+    background-image:linear-gradient(rgba(90, 73, 90, 0.5),#8a4a8a) ,url(../image/loginwall.jpg);
+    background-attachment: fixed;
+    background-size: cover;
+    font-family: sans-serif;  
+   
+}
+.txt-light{
+    color: white;
+}
+
+.col-lg-6{
+    padding-bottom: 10px;
+}
